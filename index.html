@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>GEN·AI ARCHIVE — A Curved Learning Gallery</title>
+    <meta name="description" content="An immersive 3D cylindrical gallery covering the complete Generative AI curriculum, from tokenization to multi-agent systems." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <!-- WebGL mount point -->
+    <div id="gl"></div>
+
+    <!-- Top navigation -->
+    <nav id="nav">
+      <div class="nav-left">
+        <span class="brand">GEN·AI <em>/</em> ARCHIVE</span>
+        <span class="brand-sub">CURVED LEARNING GALLERY · 30 MODULES</span>
+      </div>
+      <div class="nav-right">
+        <button id="soundToggle" class="chip-btn" aria-pressed="false">
+          SOUND <span class="chip-state">[OFF]</span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Tier readout (bottom-left HUD) -->
+    <div id="tierHud" aria-live="polite">
+      <span class="hud-tier">TIER 01</span>
+      <span class="hud-divider"></span>
+      <span class="hud-name">FOUNDATIONS</span>
+      <span class="hud-level">BEGINNER</span>
+    </div>
+
+    <!-- Interaction hint -->
+    <div id="hint">
+      <span class="hint-key">DRAG</span> to orbit &amp; climb tiers
+      <span class="hint-sep">·</span>
+      <span class="hint-key">CLICK</span> a module to enter
+    </div>
+
+    <!-- Back to grid (visible in focus mode) -->
+    <button id="backBtn" class="chip-btn" aria-hidden="true">
+      <span class="back-arrow">←</span> BACK TO GRID
+    </button>
+
+    <!-- 2D reading pane (revealed when a card eclipses the viewport) -->
+    <aside id="readingPane" aria-hidden="true">
+      <div class="pane-inner">
+        <header class="pane-header">
+          <span id="paneModule" class="pane-module">MODULE 01 / TIER 01</span>
+          <span id="paneTier" class="pane-tier-chip">FOUNDATIONS</span>
+        </header>
+        <h1 id="paneTitle" class="pane-title">—</h1>
+        <p id="paneAbstract" class="pane-abstract">—</p>
+        <div class="pane-rule"></div>
+        <h2 class="pane-section-label">DEEP DIVE — MECHANICS</h2>
+        <p id="paneDeepDive" class="pane-deepdive">—</p>
+        <footer class="pane-footer">
+          <span id="paneFooterIdx">01 / 30</span>
+          <span>GEN·AI ARCHIVE</span>
+        </footer>
+      </div>
+    </aside>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

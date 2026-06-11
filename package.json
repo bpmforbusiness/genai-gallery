@@ -1,0 +1,19 @@
+{
+  "name": "genai-curved-gallery",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Immersive 3D curved learning gallery — a complete Generative AI curriculum rendered on a cylindrical WebGL wall.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "gsap": "^3.12.7",
+    "three": "^0.172.0"
+  },
+  "devDependencies": {
+    "vite": "^6.0.7"
+  }
+}
